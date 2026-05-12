@@ -1,0 +1,128 @@
+/* Fonts */
+@font-face {
+    font-family: 'MuseoSansCyrl';
+    font-weight: 100;
+    src: url('../fonts/MuseoSansCyrl/100/MuseoSansCyrl-100.eot');
+    /* IE9 Compat Modes */
+    src: url('../fonts/MuseoSansCyrl/100/MuseoSansCyrl-100.eot?#iefix') format('embedded-opentype'),
+        /* IE6-IE8 */
+        url('../fonts/MuseoSansCyrl/100/MuseoSansCyrl-100.woff2') format('woff2'),
+        /* Super Modern Browsers */
+        url('../fonts/MuseoSansCyrl/100/MuseoSansCyrl-100.woff') format('woff'),
+        /* Pretty Modern Browsers */
+        url('../fonts/MuseoSansCyrl/100/MuseoSansCyrl-100.ttf') format('truetype'),
+        /* Safari, Android, iOS */
+        url('../fonts/MuseoSansCyrl/100/MuseoSansCyrl-100.svg#MuseoSansCyrl') format('svg');
+    /* Legacy iOS */
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MuseoSansCyrl';
+    font-weight: 100;
+    font-style: italic;
+    src: url('../fonts/MuseoSansCyrl/100_italic/MuseoSansCyrl-100Italic.eot');
+    /* IE9 Compat Modes */
+    src: url('../fonts/MuseoSansCyrl/100_italic/MuseoSansCyrl-100Italic.eot?#iefix') format('embedded-opentype'),
+        /* IE6-IE8 */
+        url('../fonts/MuseoSansCyrl/100_italic/MuseoSansCyrl-100Italic.woff2') format('woff2'),
+        /* Super Modern Browsers */
+        url('../fonts/MuseoSansCyrl/100_italic/MuseoSansCyrl-100Italic.woff') format('woff'),
+        /* Pretty Modern Browsers */
+        url('../fonts/MuseoSansCyrl/100_italic/MuseoSansCyrl-100Italic.ttf') format('truetype'),
+        /* Safari, Android, iOS */
+        url('../fonts/MuseoSansCyrl/100_italic/MuseoSansCyrl-100Italic.svg#MuseoSansCyrl') format('svg');
+    /* Legacy iOS */
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MuseoSansCyrl';
+    font-weight: 300;
+    src: url('../fonts/MuseoSansCyrl/300/MuseoSansCyrl-300.eot');
+    /* IE9 Compat Modes */
+    src: url('../fonts/MuseoSansCyrl/300/MuseoSansCyrl-300.eot?#iefix') format('embedded-opentype'),
+        /* IE6-IE8 */
+        url('../fonts/MuseoSansCyrl/300/MuseoSansCyrl-300.woff2') format('woff2'),
+        /* Super Modern Browsers */
+        url('../fonts/MuseoSansCyrl/300/MuseoSansCyrl-300.woff') format('woff'),
+        /* Pretty Modern Browsers */
+        url('../fonts/MuseoSansCyrl/300/MuseoSansCyrl-300.ttf') format('truetype'),
+        /* Safari, Android, iOS */
+        url('../fonts/MuseoSansCyrl/300/MuseoSansCyrl-300.svg#MuseoSansCyrl') format('svg');
+    /* Legacy iOS */
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MuseoSansCyrl';
+    font-weight: 300;
+    font-style: italic;
+    src: url('../fonts/MuseoSansCyrl/300_italic/MuseoSansCyrl-300Italic.eot');
+    /* IE9 Compat Modes */
+    src: url('../fonts/MuseoSansCyrl/300_italic/MuseoSansCyrl-300Italic.eot?#iefix') format('embedded-opentype'),
+        /* IE6-IE8 */
+        url('../fonts/MuseoSansCyrl/300_italic/MuseoSansCyrl-300Italic.woff2') format('woff2'),
+        /* Super Modern Browsers */
+        url('../fonts/MuseoSansCyrl/300_italic/MuseoSansCyrl-300Italic.woff') format('woff'),
+        /* Pretty Modern Browsers */
+        url('../fonts/MuseoSansCyrl/300_italic/MuseoSansCyrl-300Italic.ttf') format('truetype'),
+        /* Safari, Android, iOS */
+        url('../fonts/MuseoSansCyrl/300_italic/MuseoSansCyrl-300Italic.svg#MuseoSansCyrl') format('svg');
+    /* Legacy iOS */
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MuseoSansCyrl';
+    font-weight: 900;
+    src: url('../fonts/MuseoSansCyrl/900/MuseoSansCyrl-900.eot');
+    /* IE9 Compat Modes */
+    src: url('../fonts/MuseoSansCyrl/900/MuseoSansCyrl-900.eot?#iefix') format('embedded-opentype'),
+        /* IE6-IE8 */
+        url('../fonts/MuseoSansCyrl/900/MuseoSansCyrl-900.woff2') format('woff2'),
+        /* Super Modern Browsers */
+        url('../fonts/MuseoSansCyrl/900/MuseoSansCyrl-900.woff') format('woff'),
+        /* Pretty Modern Browsers */
+        url('../fonts/MuseoSansCyrl/900/MuseoSansCyrl-900.ttf') format('truetype'),
+        /* Safari, Android, iOS */
+        url('../fonts/MuseoSansCyrl/900/MuseoSansCyrl-900.svg#MuseoSansCyrl') format('svg');
+    /* Legacy iOS */
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MuseoSansCyrl';
+    font-weight: 900;
+    font-style: italic;
+    src: url('../fonts/MuseoSansCyrl/900_italic/MuseoSansCyrl-300Italic.eot');
+    /* IE9 Compat Modes */
+    src: url('../fonts/MuseoSansCyrl/900_italic/MuseoSansCyrl-300Italic.eot?#iefix') format('embedded-opentype'),
+        /* IE6-IE8 */
+        url('../fonts/MuseoSansCyrl/900_italic/MuseoSansCyrl-300Italic.woff2') format('woff2'),
+        /* Super Modern Browsers */
+        url('../fonts/MuseoSansCyrl/900_italic/MuseoSansCyrl-300Italic.woff') format('woff'),
+        /* Pretty Modern Browsers */
+        url('../fonts/MuseoSansCyrl/900_italic/MuseoSansCyrl-300Italic.ttf') format('truetype'),
+        /* Safari, Android, iOS */
+        url('../fonts/MuseoSansCyrl/900_italic/MuseoSansCyrl-300Italic.svg#MuseoSansCyrl') format('svg');
+    /* Legacy iOS */
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Natasha';
+    src: url('../fonts/Natasha/Natasha.eot');
+    /* IE9 Compat Modes */
+    src: url('../fonts/Natasha/Natasha.eot?#iefix') format('embedded-opentype'),
+        /* IE6-IE8 */
+        url('../fonts/Natasha/Natasha.woff2') format('woff2'),
+        /* Super Modern Browsers */
+        url('../fonts/Natasha/Natasha.woff') format('woff'),
+        /* Pretty Modern Browsers */
+        url('../fonts/Natasha/Natasha.ttf') format('truetype'),
+        /* Safari, Android, iOS */
+        url('../fonts/Natasha/Natasha.svg#Natasha') format('svg');
+    /* Legacy iOS */
+    font-display: swap;
+}
